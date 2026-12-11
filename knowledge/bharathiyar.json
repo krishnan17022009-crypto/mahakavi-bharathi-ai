@@ -1,0 +1,347 @@
+{
+  "collection": "mahakavi-bharathiyar",
+  "version": 1,
+  "documents": [
+    {
+      "id": "biography-en",
+      "title": "Subramania Bharati — biography overview",
+      "content": "Subramania Bharati, also known as Bharati or Bharathiyar and Mahakavi Bharati, was a Tamil poet, writer, composer, journalist, teacher, independence activist, social reformer, and polyglot. He was born in Ettayapuram on 11 December 1882. His early education included Tirunelveli, and he later lived in Varanasi. He studied in Tirunelveli and Varanasi. His literary career included work for publications such as Swadesamitran, The Hindu, Bala Bharata, Vijaya, Chakravarthini, and India. He lived in French-controlled Pondicherry from 1908 to 1918 after a British arrest warrant. His writings addressed freedom, women's emancipation, opposition to child marriage, caste, society, religion, and spirituality. His works include Panjali Sabatham, Kannan Paatu, Kuyil Paatu, Paapa Paatu, Chinnanchriu Kiliye, and Vinayagar Nanmanimalai.",
+      "source": {
+        "source": "English Wikipedia",
+        "title": "Subramania Bharati",
+        "url": "https://en.wikipedia.org/wiki/Subramania_Bharati",
+        "language": "en"
+      }
+    },
+    {
+      "id": "biography-ta",
+      "title": "சுப்பிரமணிய பாரதி — வாழ்க்கைக் குறிப்பு",
+      "content": "சின்னசுவாமி சுப்பிரமணிய பாரதி, பாரதியார் என அழைக்கப்படும் கவிஞர், எழுத்தாளர், இதழாசிரியர், விடுதலைப் போராட்ட வீரர் மற்றும் சமூகச் சீர்திருத்தவாதி. 11 டிசம்பர் 1882இல் எட்டயபுரத்தில் பிறந்தார். பெண்கள் விடுதலை, சாதி மறுப்பு, குழந்தைத் திருமண எதிர்ப்பு ஆகிய கருத்துகளை முன்வைத்தார். திருநெல்வேலி மற்றும் வாரணாசியில் கல்வி பயின்றார். பல இதழ்களில் பணியாற்றினார். புதுச்சேரியில் வாழ்ந்தபோது தேச விடுதலை, சமூகம் மற்றும் ஆன்மிகம் பற்றிய படைப்புகளை எழுதினார். பாரதியாரின் வாழ்க்கை வரலாறு மற்றும் வாழ்க்கைக் குறிப்பில் இத்தகவல்கள் இடம்பெறுகின்றன.",
+      "source": {
+        "source": "Tamil Wikipedia",
+        "title": "சுப்பிரமணிய பாரதி",
+        "url": "https://ta.wikipedia.org/wiki/சுப்பிரமணிய_பாரதி",
+        "language": "ta"
+      }
+    },
+    {
+      "id": "personal-name-en",
+      "title": "Birth name and personal name",
+      "content": "Subramania Bharati was born Chinnaswami Subramaniyan. English Wikipedia explains that Chinnaswami is a patronym and Subramaniyan is his given name. He is widely known as C. Subramania Bharati and Bharathiyar.",
+      "source": {
+        "source": "English Wikipedia",
+        "title": "Subramania Bharati",
+        "url": "https://en.wikipedia.org/wiki/Subramania_Bharati",
+        "language": "en"
+      }
+    },
+    {
+      "id": "wikidata-name-alias",
+      "title": "Wikidata name alias",
+      "content": "Wikidata records Chinnaswami Subramania Bharati as an alias for Subramanya Bharathi, entity Q256286.",
+      "source": {
+        "source": "Wikidata",
+        "title": "Subramanya Bharathi (Q256286)",
+        "url": "https://www.wikidata.org/wiki/Q256286",
+        "language": "en"
+      }
+    },
+    {
+      "id": "exile-1908-en",
+      "title": "Exile in French-controlled Pondicherry",
+      "content": "In 1908, after the British Government issued an arrest warrant, Bharati escaped to Pondicherry, which was under French rule. He lived there in exile until about 1918. Pondicherry is now called Puducherry.",
+      "source": {
+        "source": "English Wikipedia",
+        "title": "Subramania Bharati",
+        "url": "https://en.wikipedia.org/wiki/Subramania_Bharati",
+        "language": "en"
+      }
+    },
+    {
+      "id": "family-chellamma-en",
+      "title": "Chellamma — wife of Subramania Bharati",
+      "content": "Chellamma Bharati, also known as Chellamma, was Subramania Bharati's wife. The biography records their marriage in 1897.",
+      "family_relationships": [
+        {
+          "entity_id": "chellamma",
+          "relationship": "wife"
+        }
+      ],
+      "source": {
+        "source": "English Wikipedia",
+        "title": "Subramania Bharati",
+        "url": "https://en.wikipedia.org/wiki/Subramania_Bharati",
+        "language": "en"
+      }
+    },
+    {
+      "id": "family-chellamma-ta",
+      "title": "செல்லம்மாள் — பாரதியாரின் மனைவி",
+      "content": "தமிழ் விக்கிப்பீடியாவின் சுப்பிரமணிய பாரதி வாழ்க்கைக் கட்டுரை செல்லம்மாளை பாரதியாரின் மனைவியாகக் குறிப்பிடுகிறது.",
+      "family_relationships": [
+        {
+          "entity_id": "chellamma",
+          "relationship": "wife"
+        }
+      ],
+      "source": {
+        "source": "Tamil Wikipedia",
+        "title": "சுப்பிரமணிய பாரதி",
+        "url": "https://ta.wikipedia.org/wiki/சுப்பிரமணிய_பாரதி",
+        "language": "ta"
+      }
+    },
+    {
+      "id": "family-daughters-ta",
+      "title": "பாரதியாரின் மகள்கள் — தங்கம்மாள் மற்றும் சகுந்தலா",
+      "content": "The Tamil Wikipedia biography lists Bharati's daughters as Thangammal (born 1904) and Sakunthala (born 1908). தமிழ் விக்கிப்பீடியா வாழ்க்கைக் கட்டுரை பாரதியாரின் மகள்களாக தங்கம்மாள் (1904) மற்றும் சகுந்தலா (1908) ஆகியோரைப் பட்டியலிடுகிறது.",
+      "family_relationships": [
+        {
+          "entity_id": "thangammal",
+          "relationship": "daughter"
+        },
+        {
+          "entity_id": "sakunthala",
+          "relationship": "daughter"
+        }
+      ],
+      "source": {
+        "source": "Tamil Wikipedia",
+        "title": "சுப்பிரமணிய பாரதி",
+        "url": "https://ta.wikipedia.org/wiki/சுப்பிரமணிய_பாரதி",
+        "language": "ta"
+      }
+    },
+    {
+      "id": "literary-works-en",
+      "title": "Literary works",
+      "content": "Bharati's writings cover political, social, and spiritual themes. The English Wikipedia biography lists Panjali Sabatham, Kannan Paatu, Kuyil Paatu, Paapa Paatu, Chinnanchriu Kiliye, and Vinayagar Nanmanimalai among his works, and notes Tamil translations of Patanjali's Yoga Sutra and the Bhagavat Gita. His poems and songs are widely used in Tamil literature and music. A poem's title and literary form can be verified here, but the full text and individual interpretations require a specific edition.",
+      "source": {
+        "source": "English Wikipedia",
+        "title": "Subramania Bharati",
+        "url": "https://en.wikipedia.org/wiki/Subramania_Bharati",
+        "language": "en"
+      }
+    },
+    {
+      "id": "pondicherry-works-1912",
+      "title": "Major works composed in Pondicherry in 1912",
+      "content": "During his Pondicherry exile, Bharati composed three of his major works in 1912: Kuyil Pattu, Panjali Sabatham, and Kannan Pattu.",
+      "source": {
+        "source": "English Wikipedia",
+        "title": "Subramania Bharati",
+        "url": "https://en.wikipedia.org/wiki/Subramania_Bharati",
+        "language": "en"
+      }
+    },
+    {
+      "id": "literary-works-ta",
+      "title": "பாரதியாரின் இலக்கியப் படைப்புகள்",
+      "content": "பாரதியாரின் கவிதை, கவிதைகள், பாடல், பாடல்கள், இலக்கியம், வாழ்க்கைக் கட்டுரை ஆகியவை அரசியல், சமூகம் மற்றும் ஆன்மிகக் கருத்துகளை உள்ளடக்குகின்றன. ஆங்கில விக்கிப்பீடியா வாழ்க்கைக் கட்டுரை Panjali Sabatham, Kannan Paatu, Kuyil Paatu, Paapa Paatu, Chinnanchriu Kiliye, Vinayagar Nanmanimalai ஆகிய படைப்புகளைப் பட்டியலிடுகிறது. குறிப்பிட்ட கவிதையின் முழு உரையும் பொருளும் பதிப்பைச் சரிபார்த்த பிறகே உறுதியாகக் கூறப்பட வேண்டும்.",
+      "source": {
+        "source": "English Wikipedia",
+        "title": "Subramania Bharati",
+        "url": "https://en.wikipedia.org/wiki/Subramania_Bharati",
+        "language": "ta"
+      }
+    },
+    {
+      "id": "social-reform-en",
+      "title": "Social reform and women's emancipation",
+      "content": "Bharati advocated women's emancipation and opposed child marriage and the caste system. His poems and writings addressed social reform, society, religion, and equality. His works also included patriotic songs associated with the Indian independence movement. These are documented themes; a reading of a particular poem's meaning is an interpretation and should be labelled as such.",
+      "source": {
+        "source": "English Wikipedia",
+        "title": "Subramania Bharati",
+        "url": "https://en.wikipedia.org/wiki/Subramania_Bharati",
+        "language": "en"
+      }
+    },
+    {
+      "id": "wikidata-identity",
+      "title": "Wikidata identity record",
+      "content": "Subramanya Bharathi is identified in Wikidata as a Tamil poet, social reformer, and fighter for Indian freedom and women's rights. The record's stable entity identifier is Q256286. Dates in the record may differ from biographical articles; check claims against other sources before repeating them.",
+      "source": {
+        "source": "Wikidata",
+        "title": "Subramanya Bharathi (Q256286)",
+        "url": "https://www.wikidata.org/wiki/Q256286",
+        "language": "en"
+      }
+    },
+    {
+      "id": "achamillai-reference",
+      "title": "Achamillai Achamillai reference",
+      "content": "The English Wikipedia article about the film Achamillai Achamillai says its title refers to a poem written by Subramania Bharati. That reference supports the title attribution, but it does not provide an authoritative full poem text or a complete interpretation.",
+      "source": {
+        "source": "English Wikipedia",
+        "title": "Achamillai Achamillai",
+        "url": "https://en.wikipedia.org/wiki/Achamillai_Achamillai_(film)",
+        "language": "en"
+      }
+    },
+    {
+      "id": "achamillai-reference-ta",
+      "title": "அச்சமில்லை அச்சமில்லை — குறிப்பு",
+      "content": "அச்சமில்லை அச்சமில்லை (Achamillai Achamillai) என்ற தலைப்பு சுப்பிரமணிய பாரதி எழுதிய கவிதையைக் குறிக்கிறது என்று மேற்கோள் காட்டப்பட்ட ஆங்கிலக் கட்டுரை குறிப்பிடுகிறது. இங்கு கவிதையின் முழு உரையும் குறிப்பிட்ட பதிப்பும் சரிபார்க்கப்படவில்லை; வரிகளை வழங்கினால் அவற்றின் பொருளை விளக்க உதவலாம்.",
+      "source": {
+        "source": "English Wikipedia",
+        "title": "Achamillai Achamillai",
+        "url": "https://en.wikipedia.org/wiki/Achamillai_Achamillai_(film)",
+        "language": "en"
+      }
+    },
+    {
+      "id": "swadesamitran-assistant-editor-en",
+      "title": "Bharati as assistant editor of Swadesamitran",
+      "content": "Subramania Bharati joined the Tamil daily newspaper Swadesamitran in Madras in November 1904 as an assistant editor. G. Subramania Iyer was the founder of Swadesamitran.",
+      "source": {
+        "source": "Tamil Digital Library",
+        "title": "Poems of Subramania Bharati",
+        "url": "https://www.tamildigitallibrary.in/admin/assets/book/TVA_BOK_0012732_Poems_of_Subramania_Bharati.pdf",
+        "language": "en"
+      }
+    },
+    {
+      "id": "india-weekly-editor-en",
+      "title": "Bharati as editor of the India Tamil weekly",
+      "content": "Subramania Bharati left Swadesamitran and joined India as its editor in August 1906 according to S. Vijaya Bharati’s annotated biography. The publication was a Tamil weekly in Madras. The biography notes that his name was not printed as editor in the magazine. Other accounts place his editorial work from 1907, so the exact start date is reported differently.",
+      "source": {
+        "source": "S. Vijaya Bharati, Annotated Biography of C. Subramania Bharati",
+        "title": "Annotated Biography of C. Subramania Bharati",
+        "url": "https://subramaniabharati.com/wp-content/uploads/2013/01/annotated-biography1.pdf",
+        "language": "en"
+      }
+    },
+    {
+      "id": "india-weekly-editor-ta",
+      "title": "‘இந்தியா’ தமிழ் வார இதழின் ஆசிரியராகப் பாரதி",
+      "content": "எஸ். விஜய பாரதியின் குறிப்புரையுடன் கூடிய வாழ்க்கை வரலாற்றின்படி, பாரதியார் 1906 ஆகஸ்டில் சுதேசமித்திரன் மற்றும் சக்ரவர்த்தினி இதழ்களை விட்டு ‘இந்தியா’ தமிழ் வார இதழில் ஆசிரியராக இணைந்தார். சில பிற வாழ்க்கை வரலாற்றுக் குறிப்புகள் அவரது ஆசிரியர் பணியை 1907 முதல் எனக் குறிப்பிடுகின்றன; எனவே தொடக்க ஆண்டில் ஆதாரங்களுக்கு இடையே வேறுபாடு உள்ளது.",
+      "source": {
+        "source": "S. Vijaya Bharati, Annotated Biography of C. Subramania Bharati",
+        "title": "Annotated Biography of C. Subramania Bharati",
+        "url": "https://subramaniabharati.com/wp-content/uploads/2013/01/annotated-biography1.pdf",
+        "language": "en"
+      }
+    }
+  ],
+  "poems": [
+    {
+      "id": "achamillai",
+      "title": "Achamillai",
+      "title_ta": "அச்சமில்லை",
+      "original_text": "அச்சமில்லை அச்சமில்லை அச்சமென்ப தில்லையே\nஇச்சகத்து ளோரெலாம் எதிர்த்து நின்ற போதினும்,\nஅச்சமில்லை அச்சமில்லை அச்சமென்பதில்லையே\nதுச்சமாக எண்ணி நம்மைச் தூறுசெய்த போதினும்",
+      "interpretation": "Project Madurai's cited edition includes this poem. Its connection to courage and perseverance is an interpretation of the poem.",
+      "interpretation_ta": "Project Madurai-யின் பதிப்பில் இந்தப் பாடல் இடம்பெறுகிறது. தைரியம் மற்றும் விடாமுயற்சியுடன் இதை இணைப்பது கவிதை சார்ந்த விளக்கம்.",
+      "mood_fit": "Hope and courage (interpretive recommendation)",
+      "mood_fit_ta": "நம்பிக்கையும் தைரியமும் (விளக்க அடிப்படையிலான பரிந்துரை)",
+      "language": "en",
+      "title_source": {
+        "source": "Project Madurai",
+        "title": "ஞானப் பாடல்கள், பல்வகைப் பாடல்கள் & சுயசரிதை",
+        "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0021.html",
+        "language": "ta"
+      },
+      "text_source": {
+        "source": "Project Madurai",
+        "title": "ஞானப் பாடல்கள், பல்வகைப் பாடல்கள் & சுயசரிதை",
+        "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0021.html",
+        "language": "ta",
+        "verified": true
+      }
+    },
+    {
+      "id": "chinnanchriu-kiliye",
+      "title": "Chinnanchriu Kiliye",
+      "interpretation": "A warm, affectionate recommendation for a gentle moment. This is an interpretation of the title and use, not a quotation.",
+      "mood_fit": "Comfort and companionship",
+      "language": "en",
+      "title_source": {
+        "source": "English Wikipedia",
+        "title": "Subramania Bharati",
+        "url": "https://en.wikipedia.org/wiki/Subramania_Bharati",
+        "language": "en"
+      }
+    },
+    {
+      "id": "paapa-paatu",
+      "title": "Paapa Paatu",
+      "interpretation": "A child-centred work listed among Bharati's poems; a light, playful choice. The mood match is an interpretation.",
+      "mood_fit": "Joy and gentle distraction",
+      "language": "en",
+      "title_source": {
+        "source": "English Wikipedia",
+        "title": "Subramania Bharati",
+        "url": "https://en.wikipedia.org/wiki/Subramania_Bharati",
+        "language": "en"
+      }
+    },
+    {
+      "id": "kuyil-paatu",
+      "title": "Kuyil Paatu",
+      "title_ta": "குயில் பாட்டு",
+      "interpretation": "Project Madurai's cited edition includes Kuyil Paatu. It is offered as a change of scene for curious readers; the mood match is interpretive.",
+      "interpretation_ta": "Project Madurai-யின் பதிப்பில் குயில் பாட்டு இடம்பெறுகிறது. புதிய வாசிப்பு அனுபவமாகப் பரிந்துரைக்கிறேன்; உணர்வுடன் இதை இணைப்பது என் விளக்கம்.",
+      "mood_fit": "Curiosity and a change of scene",
+      "mood_fit_ta": "ஆர்வமும் புதிய வாசிப்பு அனுபவமும்",
+      "language": "en",
+      "title_source": {
+        "source": "Project Madurai",
+        "title": "C. Subramaniya Bharathiyar Songs — Part III",
+        "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0049.html",
+        "language": "ta"
+      },
+      "text_source": {
+        "source": "Project Madurai",
+        "title": "C. Subramaniya Bharathiyar Songs — Part III",
+        "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0049.html",
+        "language": "ta",
+        "verified": true
+      }
+    },
+    {
+      "id": "panjali-sabatham",
+      "title": "Panjali Sabatham — Part I",
+      "title_ta": "பாஞ்சாலி சபதம் — முதற் பாகம்",
+      "interpretation": "Project Madurai's cited edition presents Part I of this narrative work. The link is specifically to that part, not the complete work.",
+      "interpretation_ta": "இந்தக் காப்பியத்தின் முதற் பாகத்தை Project Madurai பதிப்பு வழங்குகிறது. இணைப்பு முதற் பாகத்திற்கே; முழுப் படைப்பிற்கல்ல.",
+      "mood_fit": "Focused reading",
+      "mood_fit_ta": "கவனமான வாசிப்பு",
+      "language": "en",
+      "title_source": {
+        "source": "Project Madurai",
+        "title": "C. Subramaniya Bharathiyar Songs — Part IV: Panjali Sabatham, Part I",
+        "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0091.html",
+        "language": "ta"
+      },
+      "text_source": {
+        "source": "Project Madurai",
+        "title": "C. Subramaniya Bharathiyar Songs — Part IV: Panjali Sabatham, Part I",
+        "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0091.html",
+        "language": "ta",
+        "verified": true
+      }
+    },
+    {
+      "id": "kannan-paatu",
+      "title": "Kannan Paatu",
+      "title_ta": "கண்ணன் பாட்டு",
+      "interpretation": "Project Madurai's cited edition includes Kannan Paatu, including a poem titled “Kannan — My Friend.” Its association with comfort and companionship is an interpretation.",
+      "interpretation_ta": "Project Madurai-யின் பதிப்பில் “கண்ணன் — என் தோழன்” உள்ளிட்ட கண்ணன் பாட்டு இடம்பெறுகிறது. ஆறுதல் மற்றும் நட்புடன் இதை இணைப்பது கவிதை சார்ந்த விளக்கம்.",
+      "mood_fit": "Comfort and companionship (interpretive recommendation)",
+      "mood_fit_ta": "ஆறுதலும் நட்பும் (விளக்க அடிப்படையிலான பரிந்துரை)",
+      "language": "en",
+      "title_source": {
+        "source": "Project Madurai",
+        "title": "C. Subramaniya Bharathiyar Songs — Part III",
+        "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0049.html",
+        "language": "ta"
+      },
+      "text_source": {
+        "source": "Project Madurai",
+        "title": "C. Subramaniya Bharathiyar Songs — Part III",
+        "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0049.html",
+        "language": "ta",
+        "verified": true
+      }
+    }
+  ]
+}

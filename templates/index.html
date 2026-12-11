@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#11110f">
+    <title>MAHAKAVI AI | Bilingual AI Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="{{ url_for('static', filename='script.js') }}" defer></script>
+</head>
+<body>
+    <div class="page-shell">
+        <header class="site-header">
+            <a class="brand" href="/" aria-label="MAHAKAVI AI home">
+                <span class="brand-mark" aria-hidden="true">ம</span>
+                <span>
+                    <span class="brand-name">MAHAKAVI <i>AI</i></span>
+                    <span class="brand-subtitle">A bilingual assistant with Bharathiyar expertise</span>
+                </span>
+            </a>
+            <span class="header-note"><span class="status-dot"></span> Curious questions, thoughtfully answered</span>
+        </header>
+
+        <main class="layout">
+            <section class="intro-panel" aria-labelledby="intro-title">
+                <p class="eyebrow">POET · REFORMER · FREEDOM FIGHTER</p>
+                <h1 id="intro-title">Discover the mind.<br><span>Explore the words.</span></h1>
+                <p class="intro-copy">Ask about science, programming, learning, or everyday topics—in English or Tamil. Explore Bharathiyar's life, poetry, and ideas in depth.</p>
+                <div class="intro-rule" aria-hidden="true"><span></span></div>
+                <div class="intro-quote">
+                    <span class="quote-mark" aria-hidden="true">“</span>
+                    <p>Explore a subject, solve a problem, or discover the world of Mahakavi Bharathiyar.</p>
+                </div>
+            </section>
+
+            <section class="chat-panel" aria-label="Chat with MAHAKAVI AI">
+                <div class="chat-heading">
+                    <div class="assistant-avatar" aria-hidden="true">ம</div>
+                    <div>
+                        <h2>MAHAKAVI AI</h2>
+                        <p>Here to listen and help you explore</p>
+                    </div>
+                    <button class="icon-button clear-button" id="clearButton" type="button" title="Clear chat" aria-label="Clear chat">
+                        <span aria-hidden="true">↻</span>
+                    </button>
+                </div>
+
+                <div class="chat-toolbar">
+                    <label class="language-label" for="languageSelect">Reply in</label>
+                    <select id="languageSelect" aria-label="Reply language">
+                        <option value="auto">Auto-detect</option>
+                        <option value="en">English</option>
+                        <option value="ta">தமிழ்</option>
+                    </select>
+                </div>
+
+                <div class="conversation" id="chatMessages" role="log" aria-live="polite" aria-relevant="additions">
+                    <article class="message assistant-message">
+                        <div class="message-bubble">
+                            <p>Vanakkam! Welcome to MAHAKAVI AI. How can I help you today?</p>
+                            <p class="tamil-greeting" lang="ta">வணக்கம்! பாரதியாரைப் பற்றி என்ன தெரிந்துகொள்ள விரும்புகிறீர்கள்?</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="suggestions" aria-label="Suggested questions">
+                    <button type="button" class="suggestion" data-prompt="Who is Bharathiyar?">Who is Bharathiyar?</button>
+                    <button type="button" class="suggestion" data-prompt="Tell me about Bharathiyar's poems">His poems</button>
+                    <button type="button" class="suggestion" data-prompt="Explain recursion with a simple example">Explain recursion</button>
+                    <button type="button" class="suggestion" data-prompt="பாரதியார் யார்?">பாரதியார் யார்?</button>
+                </div>
+
+                <form class="composer" id="chatForm">
+                    <label class="visually-hidden" for="userInput">Your message</label>
+                    <textarea id="userInput" rows="1" maxlength="1200" placeholder="Ask anything in English or Tamil…" autocomplete="off"></textarea>
+                    <button class="icon-button voice-button" id="voiceButton" type="button" title="Voice input" aria-label="Start voice input">
+                        <span aria-hidden="true">◖</span>
+                    </button>
+                    <button class="send-button" id="sendButton" type="submit">Send <span aria-hidden="true">↗</span></button>
+                </form>
+                <p class="voice-status" id="voiceStatus" role="status" aria-live="polite"></p>
+                <p class="privacy-note">Concise answers, with uncertainty stated when a fact cannot be verified.</p>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <span>MAHAKAVI AI</span>
+            <span>Rooted in Tamil literature · Built for curious minds</span>
+        </footer>
+    </div>
+</body>
+</html>

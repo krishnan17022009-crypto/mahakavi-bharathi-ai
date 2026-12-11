@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: mahakavi-bharathi-ai
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn --workers 1 --threads 4 --timeout 130 app:app
+    healthCheckPath: /
+    envVars:
+      - key: FLASK_SECRET_KEY
+        generateValue: true
+      - key: OLLAMA_URL
+        sync: false
+      - key: OLLAMA_API_KEY
+        sync: false
+      - key: OLLAMA_MODEL
+        value: qwen2.5:3b
+      - key: OLLAMA_EMBEDDING_MODEL
+        value: ""
+      - key: OLLAMA_TIMEOUT_SECONDS
+        value: "120"
